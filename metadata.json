@@ -1,0 +1,6 @@
+{
+  "name": "QuizMaster AI",
+  "description": "An AI-powered MCQ platform where admins generate quizzes from documents and users track their learning progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
